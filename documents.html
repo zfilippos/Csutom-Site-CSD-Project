@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Έγγραφα μαθήματος</title>
+<link rel="stylesheet" href="Style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<body>
+
+<header>
+  <h1>Έγγραφα μαθήματος</h1>
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><a href="index.html">Αρχική σελίδα</a></li>
+      <li><a href="announcement.html">Ανακοινώσεις</a></li>
+      <li><a href="communication.html">Επικοινωνία</a></li>
+      <li><a href="documents.html">Έγγραφα μαθήματος</a></li>
+      <li><a href="homework.html">Εργασίες</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <h2>Έγγραφο κώδικα HTML</h2>
+      <p class="docs">Περιγραφή: Αυτό είναι ένα παράδειγμα κώδικα HTML<br>
+        <a href="documents/Simple HTML.docx" download="Simple">Download</a>
+      </p>
+    <hr class="spaceline" size="3" color="black">
+    <h2>Έγγραφο κώδικα CSS</h2>
+      <p class="docs">Περιγραφή: Αυτό είναι ένα παράδειγμα κώδικα CSS<br>
+        <a href="documents/Simple CSS.docx" download="Simple">Download</a>
+      </p>
+  </article>
+  <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+</section>
+<script>
+let mybutton = document.getElementById("myBtn");
+
+// When the user clicks on the button, scroll to the top of the document
+function topFunction() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+</script>
+</body>
+</html>
